@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-10",
   "version": 1,
   "sistemas": [
     {
@@ -7,50 +7,46 @@
       "abbreviation": "SP",
       "nome": "RM São Paulo",
       "empresa": "SABESP",
-      "volume_pct": 72.42,
-      "updated_at": "2026-12-08",
+      "volume_pct": 72.59,
+      "updated_at": "2026-12-09",
       "reservatorios": [
         {
           "id": "cantareira",
           "nome": "Cantareira",
-          "volume_pct": 65.4
+          "volume_pct": 65.8
         },
         {
           "id": "alto_tiete",
           "nome": "Alto Tietê",
-          "volume_pct": 72.41
+          "volume_pct": 72.36
         },
         {
           "id": "guarapiranga",
           "nome": "Guarapiranga",
-          "volume_pct": 86.86
+          "volume_pct": 87.23
         },
         {
           "id": "cotia",
           "nome": "Cotia",
-          "volume_pct": 104.13
+          "volume_pct": 103.9
         },
         {
           "id": "rio_grande",
           "nome": "Rio Grande",
-          "volume_pct": 96.65
+          "volume_pct": 95.99
         },
         {
           "id": "rio_claro",
           "nome": "Rio Claro",
-          "volume_pct": 57.73
+          "volume_pct": 57.01
         },
         {
           "id": "sao_lourenço",
           "nome": "São Lourenço",
-          "volume_pct": 88.0
+          "volume_pct": 87.88
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-08",
-          "volume_pct": 44.1
-        },
         {
           "data": "2024-12-09",
           "volume_pct": 44.0
@@ -2970,6 +2966,10 @@
         {
           "data": "2026-12-08",
           "volume_pct": 72.42
+        },
+        {
+          "data": "2026-12-09",
+          "volume_pct": 72.59
         }
       ]
     },
@@ -2978,34 +2978,26 @@
       "abbreviation": "BH",
       "nome": "RM Belo Horizonte",
       "empresa": "COPASA / ANA",
-      "volume_pct": 96.83,
-      "updated_at": "2026-11-30",
+      "volume_pct": 80.08,
+      "updated_at": "2026-12-07",
       "reservatorios": [
         {
           "id": "rio_manso",
           "nome": "Rio Manso",
-          "volume_pct": 98.2
+          "volume_pct": 99.1
         },
         {
           "id": "serra_azul",
           "nome": "Serra Azul",
-          "volume_pct": 98.4
+          "volume_pct": 42.6
         },
         {
           "id": "vargem_das_flores",
           "nome": "Vargem das Flores",
-          "volume_pct": 88.2
+          "volume_pct": 91.8
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-08",
-          "volume_pct": 57.05
-        },
-        {
-          "data": "2024-12-09",
-          "volume_pct": 57.06
-        },
         {
           "data": "2024-12-10",
           "volume_pct": 57.01
@@ -5885,6 +5877,34 @@
         {
           "data": "2026-11-30",
           "volume_pct": 96.83
+        },
+        {
+          "data": "2026-12-01",
+          "volume_pct": 79.34
+        },
+        {
+          "data": "2026-12-02",
+          "volume_pct": 79.75
+        },
+        {
+          "data": "2026-12-03",
+          "volume_pct": 79.97
+        },
+        {
+          "data": "2026-12-04",
+          "volume_pct": 80.06
+        },
+        {
+          "data": "2026-12-05",
+          "volume_pct": 80.09
+        },
+        {
+          "data": "2026-12-06",
+          "volume_pct": 80.13
+        },
+        {
+          "data": "2026-12-07",
+          "volume_pct": 80.08
         }
       ]
     },
@@ -5893,29 +5913,21 @@
       "abbreviation": "DF",
       "nome": "Distrito Federal",
       "empresa": "CAESB / ADASA",
-      "volume_pct": 77.07,
-      "updated_at": "2026-12-07",
+      "volume_pct": 77.16,
+      "updated_at": "2026-12-09",
       "reservatorios": [
         {
           "id": "descoberto",
           "nome": "Descoberto",
-          "volume_pct": 75.04
+          "volume_pct": 75.35
         },
         {
           "id": "santa_maria",
           "nome": "Santa Maria",
-          "volume_pct": 79.14
+          "volume_pct": 79.01
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-08",
-          "volume_pct": 75.32
-        },
-        {
-          "data": "2024-12-09",
-          "volume_pct": 75.37
-        },
         {
           "data": "2024-12-10",
           "volume_pct": 75.42
@@ -8735,6 +8747,14 @@
         {
           "data": "2026-12-07",
           "volume_pct": 77.07
+        },
+        {
+          "data": "2026-12-08",
+          "volume_pct": 77.34
+        },
+        {
+          "data": "2026-12-09",
+          "volume_pct": 77.16
         }
       ]
     }
