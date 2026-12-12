@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "version": 1,
   "sistemas": [
     {
@@ -7,23 +7,23 @@
       "abbreviation": "SP",
       "nome": "RM São Paulo",
       "empresa": "SABESP",
-      "volume_pct": 73.4,
-      "updated_at": "2026-12-10",
+      "volume_pct": 73.74,
+      "updated_at": "2026-12-11",
       "reservatorios": [
         {
           "id": "cantareira",
           "nome": "Cantareira",
-          "volume_pct": 66.6
+          "volume_pct": 67.06
         },
         {
           "id": "alto_tiete",
           "nome": "Alto Tietê",
-          "volume_pct": 72.97
+          "volume_pct": 73.24
         },
         {
           "id": "guarapiranga",
           "nome": "Guarapiranga",
-          "volume_pct": 89.12
+          "volume_pct": 89.32
         },
         {
           "id": "cotia",
@@ -33,24 +33,20 @@
         {
           "id": "rio_grande",
           "nome": "Rio Grande",
-          "volume_pct": 96.82
+          "volume_pct": 96.72
         },
         {
           "id": "rio_claro",
           "nome": "Rio Claro",
-          "volume_pct": 56.55
+          "volume_pct": 55.86
         },
         {
           "id": "sao_lourenço",
           "nome": "São Lourenço",
-          "volume_pct": 88.39
+          "volume_pct": 88.95
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-10",
-          "volume_pct": 43.93
-        },
         {
           "data": "2024-12-11",
           "volume_pct": 44.04
@@ -2970,6 +2966,10 @@
         {
           "data": "2026-12-10",
           "volume_pct": 73.4
+        },
+        {
+          "data": "2026-12-11",
+          "volume_pct": 73.74
         }
       ]
     },
@@ -2998,10 +2998,6 @@
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-11",
-          "volume_pct": 56.87
-        },
         {
           "data": "2024-12-12",
           "volume_pct": 56.73
@@ -5910,7 +5906,7 @@
       "nome": "Distrito Federal",
       "empresa": "CAESB / ADASA",
       "volume_pct": 77.11,
-      "updated_at": "2026-12-10",
+      "updated_at": "2026-12-11",
       "reservatorios": [
         {
           "id": "descoberto",
@@ -5924,10 +5920,6 @@
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-11",
-          "volume_pct": 75.47
-        },
         {
           "data": "2024-12-12",
           "volume_pct": 75.51
@@ -8750,6 +8742,10 @@
         },
         {
           "data": "2026-12-10",
+          "volume_pct": 77.36
+        },
+        {
+          "data": "2026-12-11",
           "volume_pct": 77.11
         }
       ]
