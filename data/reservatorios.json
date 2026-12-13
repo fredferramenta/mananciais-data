@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "version": 1,
   "sistemas": [
     {
@@ -7,23 +7,23 @@
       "abbreviation": "SP",
       "nome": "RM São Paulo",
       "empresa": "SABESP",
-      "volume_pct": 73.74,
-      "updated_at": "2026-12-11",
+      "volume_pct": 74.47,
+      "updated_at": "2026-12-12",
       "reservatorios": [
         {
           "id": "cantareira",
           "nome": "Cantareira",
-          "volume_pct": 67.06
+          "volume_pct": 67.81
         },
         {
           "id": "alto_tiete",
           "nome": "Alto Tietê",
-          "volume_pct": 73.24
+          "volume_pct": 74.01
         },
         {
           "id": "guarapiranga",
           "nome": "Guarapiranga",
-          "volume_pct": 89.32
+          "volume_pct": 89.84
         },
         {
           "id": "cotia",
@@ -33,7 +33,7 @@
         {
           "id": "rio_grande",
           "nome": "Rio Grande",
-          "volume_pct": 96.72
+          "volume_pct": 98.39
         },
         {
           "id": "rio_claro",
@@ -43,14 +43,10 @@
         {
           "id": "sao_lourenço",
           "nome": "São Lourenço",
-          "volume_pct": 88.95
+          "volume_pct": 88.55
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-11",
-          "volume_pct": 44.04
-        },
         {
           "data": "2024-12-12",
           "volume_pct": 44.05
@@ -2970,6 +2966,10 @@
         {
           "data": "2026-12-11",
           "volume_pct": 73.74
+        },
+        {
+          "data": "2026-12-12",
+          "volume_pct": 74.47
         }
       ]
     },
@@ -2998,10 +2998,6 @@
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-12",
-          "volume_pct": 56.73
-        },
         {
           "data": "2024-12-13",
           "volume_pct": 56.64
@@ -5905,25 +5901,21 @@
       "abbreviation": "DF",
       "nome": "Distrito Federal",
       "empresa": "CAESB / ADASA",
-      "volume_pct": 77.11,
-      "updated_at": "2026-12-11",
+      "volume_pct": 76.97,
+      "updated_at": "2026-12-12",
       "reservatorios": [
         {
           "id": "descoberto",
           "nome": "Descoberto",
-          "volume_pct": 75.35
+          "volume_pct": 75.2
         },
         {
           "id": "santa_maria",
           "nome": "Santa Maria",
-          "volume_pct": 78.9
+          "volume_pct": 78.78
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-12",
-          "volume_pct": 75.51
-        },
         {
           "data": "2024-12-13",
           "volume_pct": 75.56
@@ -8746,7 +8738,11 @@
         },
         {
           "data": "2026-12-11",
-          "volume_pct": 77.11
+          "volume_pct": 77.23
+        },
+        {
+          "data": "2026-12-12",
+          "volume_pct": 76.97
         }
       ]
     }
