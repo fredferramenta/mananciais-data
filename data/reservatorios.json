@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "version": 1,
   "sistemas": [
     {
@@ -7,50 +7,46 @@
       "abbreviation": "SP",
       "nome": "RM São Paulo",
       "empresa": "SABESP",
-      "volume_pct": 79.02,
-      "updated_at": "2026-12-31",
+      "volume_pct": 78.92,
+      "updated_at": "2027-01-01",
       "reservatorios": [
         {
           "id": "cantareira",
           "nome": "Cantareira",
-          "volume_pct": 76.65
+          "volume_pct": 76.7
         },
         {
           "id": "alto_tiete",
           "nome": "Alto Tietê",
-          "volume_pct": 80.32
+          "volume_pct": 80.16
         },
         {
           "id": "guarapiranga",
           "nome": "Guarapiranga",
-          "volume_pct": 81.62
+          "volume_pct": 81.4
         },
         {
           "id": "cotia",
           "nome": "Cotia",
-          "volume_pct": 102.15
+          "volume_pct": 101.99
         },
         {
           "id": "rio_grande",
           "nome": "Rio Grande",
-          "volume_pct": 93.58
+          "volume_pct": 93.21
         },
         {
           "id": "rio_claro",
           "nome": "Rio Claro",
-          "volume_pct": 46.1
+          "volume_pct": 47.33
         },
         {
           "id": "sao_lourenço",
           "nome": "São Lourenço",
-          "volume_pct": 74.27
+          "volume_pct": 73.35
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-31",
-          "volume_pct": 49.04
-        },
         {
           "data": "2025-01-01",
           "volume_pct": 49.17
@@ -2970,6 +2966,10 @@
         {
           "data": "2026-12-31",
           "volume_pct": 79.02
+        },
+        {
+          "data": "2027-01-01",
+          "volume_pct": 78.92
         }
       ]
     },
@@ -2998,10 +2998,6 @@
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-31",
-          "volume_pct": 61.95
-        },
         {
           "data": "2025-01-01",
           "volume_pct": 62.56
@@ -5913,25 +5909,21 @@
       "abbreviation": "DF",
       "nome": "Distrito Federal",
       "empresa": "CAESB / ADASA",
-      "volume_pct": 78.57,
-      "updated_at": "2026-12-31",
+      "volume_pct": 78.45,
+      "updated_at": "2027-01-01",
       "reservatorios": [
         {
           "id": "descoberto",
           "nome": "Descoberto",
-          "volume_pct": 78.93
+          "volume_pct": 78.79
         },
         {
           "id": "santa_maria",
           "nome": "Santa Maria",
-          "volume_pct": 78.21
+          "volume_pct": 78.1
         }
       ],
       "historico": [
-        {
-          "data": "2024-12-31",
-          "volume_pct": 77.84
-        },
         {
           "data": "2025-01-01",
           "volume_pct": 78.0
@@ -8758,7 +8750,11 @@
         },
         {
           "data": "2026-12-31",
-          "volume_pct": 78.57
+          "volume_pct": 78.56
+        },
+        {
+          "data": "2027-01-01",
+          "volume_pct": 78.45
         }
       ]
     }
